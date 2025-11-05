@@ -3,5 +3,17 @@ name = "self-improving-agent"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
-requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "langchain",
+    "langgraph",
+    "langchain_openai",
+    "tavily-python",
+    "agentlightning[verl,apo]",
+    "unsloth",
+    "pandas",
+    "scikit-learn",
+    "rich",
+    "wandb",
+    "datasets",
+    "pyarrow",
+]
